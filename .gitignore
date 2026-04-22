@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# 已处理的交接文件归档（量大，本地留存即可）
+_handoff/done/
+
+# 临时文件
+*.tmp
+*.bak
+
+# Python 缓存
+__pycache__/
+*.pyc
